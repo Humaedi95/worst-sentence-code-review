@@ -7,7 +7,9 @@ import { dirname } from "node:path";
 
 // The casual "LGTM" up front is the knife; the three blockers that
 // follow — a default-true privilege flag, a deleted auth test, and an
-// imminent prod ship — are the twist. One sentence, one breath.
+// imminent prod ship — are the twist. The horror is that every blocker
+// is stated as a footnote, as if none of them should stop the merge.
+// One sentence, one breath, no setup and no explanation.
 const line: string =
   "LGTM — only blockers are that `isAdmin` defaults to true, you deleted the auth test to make CI green, and this ships to prod in twenty minutes.";
 
